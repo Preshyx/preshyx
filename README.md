@@ -12,7 +12,10 @@ I build software projects focused on automation, trading systems, and practical 
 - MQL5 Expert Advisors and algorithmic trading systems
 - Software reliability and maintainable systems
 
-## Featured Project
+## Featured Projects
+
+### [Levi — AI Trading Intelligence Case Study](https://github.com/Preshyx/Levi-Ai-case-Study)
+An independently developed algorithmic trading intelligence project covering market analysis, strategy research and validation, risk management, and a cross-platform mobile application. Public repository contains a case study; proprietary source code remains private.
 
 ### [MQL5 Trading Systems](https://github.com/Preshyx/mql5-trading-system)
 A collection of independently developed MQL5 Expert Advisors featuring automated order management, candlestick-based entry logic, execution filters, and configurable risk controls.
