@@ -1,65 +1,108 @@
-# Precious Johnson | Preshyx
+Precious Johnson | Preshyx
 
-**AI Product Engineering | Cloud & Software Engineering | Automation**
+Cloud Engineer | DevOps | Platform Engineering | SRE | Software Engineering
 
-I build software systems focused on practical problem-solving, automation, and intelligent applications. My work includes an AI-powered algorithmic trading platform, automated trading systems, and ongoing development across Python, mobile applications, and cloud engineering.
+I build practical software systems and cloud infrastructure, with a focus on automation, reliability, scalability, and maintainable engineering solutions.
 
-## Featured Projects
+My work spans cloud-native application development, DevOps practices, CI/CD automation, infrastructure engineering, AI-powered applications, and algorithmic trading systems.
 
-### 1. [Levi — AI-Powered Trading Intelligence](https://github.com/Preshyx/Levi-Ai-case-Study)
+Featured Projects
 
-My flagship independent product-development project.
+1. "BizOps Platform" (https://github.com/Preshyx/bizops-platform)
 
-Levi is an AI-assisted algorithmic trading intelligence platform being developed to connect market analysis, economic intelligence, strategy research, strategy validation, risk governance, and a cross-platform mobile trading experience.
+Cloud-Native Business Management Platform
 
-Its design goes beyond generating trade signals. It aims to:
+BizOps is a business management application designed to streamline business operations through a centralized platform.
 
-- Analyse market data using technical indicators and market-condition context.
-- Incorporate economic releases and historical fundamental information.
-- Generate and organise strategy hypotheses for further research.
-- Keep strategy research separate from validation and live deployment.
-- Evaluate candidates using realistic costs, out-of-sample and walk-forward testing, robustness checks, and forward testing.
-- Apply risk controls and allow a **NO TRADE** decision when conditions do not meet requirements.
-- Present charts, analysis, and historical replay through a React Native mobile application.
+Key capabilities include:
 
-**Technologies:** Python, TypeScript, React Native, Expo, PostgreSQL, and TradeCanvas.
+- Customer management
+- Product management
+- Order management
+- User authentication
+- Business dashboard
+- REST API development
 
-The public repository is a detailed case study. Proprietary source code, trading strategies, credentials, and private data remain private. Levi is an ongoing project; not every planned capability is production-ready, and no profitability claims are made.
+Technologies: Python, FastAPI, PostgreSQL, Linux, Git, Docker.
 
-### 2. [MQL5 Trading Systems](https://github.com/Preshyx/mql5-trading-system)
+Engineering focus: Backend development, database management, API design, application reliability, and cloud deployment.
 
-A collection of independently developed MQL5 Expert Advisors. The projects demonstrate automated order management, candlestick-based entry logic, execution filters, configurable parameters, and risk-control features.
+2. "UptimeWatch" (https://github.com/Preshyx/UptimeWatch)
 
-## Technical Interests
+SkillMe DevOps / CI-CD Internship Project
 
-- AI-assisted software and product development
-- Python development and automation
-- Cloud engineering and infrastructure
-- DevOps, CI/CD, and platform engineering
-- MQL5 and algorithmic trading systems
-- Mobile application development
-- Software reliability and maintainable systems
+UptimeWatch is part of my practical engineering experience through the SkillMe internship programme.
 
-## Tools & Technologies
+The project contributes to my hands-on development in DevOps, CI/CD, software delivery, and engineering workflows.
 
-- **Languages:** Python, MQL5, TypeScript
-- **Application development:** React Native, Expo
-- **Data:** PostgreSQL
-- **Tools:** Git, GitHub, VS Code
-- **Cloud & DevOps:** AWS, Linux, Docker, Terraform, CI/CD — areas of active learning and development
+Focus areas: DevOps practices, continuous integration, continuous delivery, and practical engineering collaboration.
 
-## Current Focus
+3. "Levi — AI-Powered Trading Intelligence" (https://github.com/Preshyx/Levi-Ai-case-Study)
 
-- Advancing Levi's research, validation, and mobile capabilities.
-- Building practical software and automation projects.
-- Strengthening cloud, DevOps, and infrastructure engineering skills.
-- Documenting projects with clear, maintainable engineering practices.
+Independent AI Product Development
 
-## Connect
+Levi is an AI-assisted algorithmic trading intelligence platform designed to combine market analysis, economic intelligence, strategy research, validation, and risk governance.
 
-- **GitHub:** [@Preshyx](https://github.com/Preshyx)
-- **LinkedIn:** [Precious Johnson](https://www.linkedin.com/in/precious-johnson-82a733236/)
+Its intended capabilities include:
+
+- Technical and market-condition analysis.
+- Economic and fundamental intelligence.
+- Automated strategy hypothesis research.
+- Strategy validation and robustness testing.
+- Risk management and capital preservation.
+- A NO TRADE decision when conditions are unsuitable.
+- Cross-platform mobile trading experience.
+
+Technologies: Python, TypeScript, React Native, Expo, PostgreSQL, TradeCanvas.
+
+The public repository documents the project. Proprietary source code, trading strategies, credentials, and private data remain private. Levi is an ongoing development project.
+
+4. "MQL5 Trading Systems" (https://github.com/Preshyx/mql5-trading-system)
+
+A collection of independently developed MQL5 Expert Advisors demonstrating automated trading logic, order management, execution filters, configurable parameters, and risk controls.
+
+Technology: MQL5.
+
+Technical Skills & Interests
+
+- Cloud Engineering
+- DevOps Engineering
+- Platform Engineering
+- Site Reliability Engineering (SRE)
+- CI/CD Automation
+- Infrastructure as Code
+- Backend Development
+- Database Management
+- Linux System Administration
+- AI-assisted Software Development
+- Algorithmic Trading Systems
+
+Tools & Technologies
+
+- Languages: Python, TypeScript, MQL5
+- Cloud: AWS
+- Infrastructure: Terraform
+- Containers: Docker
+- CI/CD: GitHub Actions
+- Operating Systems: Linux, Windows
+- Backend: FastAPI
+- Database: PostgreSQL
+- Mobile: React Native, Expo
+- Version Control: Git, GitHub
+
+Current Focus
+
+- Developing practical cloud engineering projects.
+- Building automated CI/CD pipelines.
+- Advancing Infrastructure as Code with Terraform.
+- Improving cloud infrastructure reliability and scalability.
+- Strengthening DevOps, Platform Engineering, and SRE capabilities.
+
+Connect With Me
+
+- GitHub: "@Preshyx" (https://github.com/Preshyx)
+- LinkedIn: "Precious Johnson" (https://www.linkedin.com/in/precious-johnson-82a733236/)
 
 ---
 
-*Focused on continuous learning, engineering discipline, and building useful technology.*
+Building practical solutions. Automating systems. Engineering for reliability and scale.
